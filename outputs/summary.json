@@ -1,0 +1,14 @@
+{
+  "raw_loans": 2260701,
+  "loans_used": 829355,
+  "defaults": 153065,
+  "default_rate_pct": 18.46,
+  "total_lent": 11924816025.0,
+  "total_net_loss": 1385114368.0,
+  "train_loans": 330175,
+  "val_loans": 123634,
+  "test_loans": 375546,
+  "test_default_rate_pct": 20.19,
+  "test_net_loss": 720197985.0,
+  "best_model": "CatBoost"
+}

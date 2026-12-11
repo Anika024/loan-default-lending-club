@@ -1,0 +1,15 @@
+check,result
+"loans used (2007-2015, finished)",829355
+default rate (%),18.46
+duplicate rows,0
+missing: mths_since_last_delinq (%),51.3
+missing: emp_length (%),5.1
+missing: mort_acc (%),6.0
+missing: revol_util (%),0.06
+missing: dti (%),0.0
+annual income = 0,2
+annual income > $1M,144
+dti < 0 or > 100,8
+revol_util > 100%,3102
+home_ownership NONE/OTHER/ANY,235
+text-coded numbers,"term ('36 months'), emp_length ('10+ years'), dates ('Dec-2015')"
